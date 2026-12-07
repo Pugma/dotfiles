@@ -4,7 +4,6 @@ minimum_release_age = "3d"
 
 [tools]
 buf = "latest"
-claude = "latest"
 flux2 = "latest"
 go = "latest"
 golangci-lint = "latest"
